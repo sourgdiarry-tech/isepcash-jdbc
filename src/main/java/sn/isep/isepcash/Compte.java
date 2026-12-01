@@ -1,8 +1,6 @@
 package sn.isep.isepcash;
 
 public class Compte {
-...
-public class Compte {
     private int id;
     private String titulaire;
     private double solde;
